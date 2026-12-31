@@ -12,10 +12,21 @@
      "media/jingtian-video-2.b64",
      "media/jingtian-video-3.b64",
      "media/jingtian-video-4.b64",
-     "media/jingtian-video-5.b64"
+     "media/jingtian-video-5.b64",
+     "media/jingtian-video-6.b64",
+     "media/jingtian-video-7.b64",
+     "media/jingtian-video-8.b64",
+     "media/jingtian-video-9.b64",
+     "media/jingtian-video-10.b64",
+     "media/jingtian-video-11.b64",
+     "media/jingtian-video-12.b64",
+     "media/jingtian-video-13.b64",
+     "media/jingtian-video-14.b64",
+     "media/jingtian-video-15.b64",
+     "media/jingtian-video-16.b64"
     ],
-    "videoSha256": "ff2367f1820d70bbddedb89199367393df07818084af81d231e2ac3daeb98ea4",
-    "videoBytes": 3692440,
+    "videoSha256": "fa0fde3fb240a13df849faf452305d9ab616023684cb01acc9828598b0c5ee3e",
+    "videoBytes": 10962664,
     "coverChunks": [
      "media/jingtian-cover-0.b64"
     ],
@@ -24,5 +35,5 @@
    }
   }
  ],
- "updated": "2026-12-31 00:04"
+ "updated": "2026-12-31 00:06"
 }
