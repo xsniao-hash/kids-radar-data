@@ -31,9 +31,12 @@
      "media/jingtian-cover-0.b64"
     ],
     "coverSha256": "4beb1afedb3a2b877b46effbef69290cc82e7d170e19742b52e5165ebf508b5f",
-    "coverBytes": 91619
-   }
+    "coverBytes": 91619,
+    "videoVersion": "male-voice-v3"
+   },
+   "version": 3
   }
  ],
- "updated": "2026-12-31 00:06"
+ "updated": "2026-12-31 01:20",
+ "version": 3
 }
